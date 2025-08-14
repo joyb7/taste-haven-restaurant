@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Taste Haven - Where Flavor Meets Comfort. A cozy, family-friendly restaurant serving delicious meals made with fresh ingredients.">
+    <meta name="keywords" content="restaurant, family-friendly, cozy, delicious food, Taste Haven">
+    <meta name="author" content="Taste Haven">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tastehaven.com/">
+    <meta property="og:title" content="Taste Haven - Where Flavor Meets Comfort">
+    <meta property="og:description" content="A cozy, family-friendly restaurant serving delicious meals made with fresh ingredients.">
+    <meta property="og:image" content="images/hero-bg.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://tastehaven.com/">
+    <meta property="twitter:title" content="Taste Haven - Where Flavor Meets Comfort">
+    <meta property="twitter:description" content="A cozy, family-friendly restaurant serving delicious meals made with fresh ingredients.">
+    <meta property="twitter:image" content="images/hero-bg.jpg">
+    
+    <title>Taste Haven - Where Flavor Meets Comfort</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dynamic background elements -->
+    <div class="floating-element"></div>
+    <div class="floating-element"></div>
+    <div class="floating-element"></div>
+    
+    <!-- Skip to Content Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <span class="arrow-up"></span>
+    </button>
+    
+    <!-- Header/Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="nav-logo">Taste Haven</a>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#hero" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#menu" class="nav-link dropdown-toggle">Menu</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#menu" class="dropdown-link" data-tab="starters">Starters</a></li>
+                            <li><a href="#menu" class="dropdown-link" data-tab="mains">Mains</a></li>
+                            <li><a href="#menu" class="dropdown-link" data-tab="desserts">Desserts</a></li>
+                            <li><a href="#menu" class="dropdown-link" data-tab="drinks">Drinks</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#gallery" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#reviews" class="nav-link">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#reservations" class="nav-link">Reservations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-down" data-aos-delay="300">Taste Haven</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="600">Where Flavor Meets Comfort</p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="900">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#reservations" class="btn btn-secondary">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h2>Our Story</h2>
+                    <p>Welcome to Taste Haven, where every meal is a celebration of flavor and comfort. Established in 2010, our family-owned restaurant has been serving delicious, home-cooked meals made from the freshest ingredients.</p>
+                    <p>Our passion for food and hospitality has been passed down through generations, creating a warm and inviting atmosphere that feels like home. We believe in using locally sourced ingredients whenever possible to support our community and ensure the highest quality dishes.</p>
+                    <p>At Taste Haven, we're not just about great food - we're about creating memorable experiences for you and your loved ones. Join us for a culinary journey that will leave you satisfied and coming back for more.</p>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <img src="images/about.jpg" alt="Taste Haven Restaurant Interior" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-tabs" data-aos="fade-up">
+                <button class="tab-btn active" data-tab="starters">Starters</button>
+                <button class="tab-btn" data-tab="mains">Mains</button>
+                <button class="tab-btn" data-tab="desserts">Desserts</button>
+                <button class="tab-btn" data-tab="drinks">Drinks</button>
+            </div>
+            <div class="menu-content">
+                <!-- Starters -->
+                <div class="menu-tab active" id="starters">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-aos="fade-up">
+                            <h3>Bruschetta Trio</h3>
+                            <p>Toasted bread topped with tomatoes, basil, and mozzarella</p>
+                            <span class="price">$8.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                            <h3>Spinach Artichoke Dip</h3>
+                            <p>Creamy dip with fresh spinach and artichoke hearts</p>
+                            <span class="price">$9.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                            <h3>Chicken Wings</h3>
+                            <p>Crispy wings with your choice of sauce</p>
+                            <span class="price">$12.99</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mains -->
+                <div class="menu-tab" id="mains">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-aos="fade-up">
+                            <h3>Grilled Salmon</h3>
+                            <p>Fresh salmon with lemon butter sauce and seasonal vegetables</p>
+                            <span class="price">$24.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                            <h3>Beef Tenderloin</h3>
+                            <p>8oz tenderloin with garlic mashed potatoes and asparagus</p>
+                            <span class="price">$29.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                            <h3>Chicken Parmesan</h3>
+                            <p>Breaded chicken breast with marinara and mozzarella</p>
+                            <span class="price">$19.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                            <h3>Vegetable Lasagna</h3>
+                            <p>Layers of pasta, vegetables, and ricotta cheese</p>
+                            <span class="price">$16.99</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Desserts -->
+                <div class="menu-tab" id="desserts">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-aos="fade-up">
+                            <h3>Chocolate Lava Cake</h3>
+                            <p>Warm chocolate cake with molten center and vanilla ice cream</p>
+                            <span class="price">$8.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                            <h3>Tiramisu</h3>
+                            <p>Classic Italian dessert with coffee and mascarpone</p>
+                            <span class="price">$7.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                            <h3>Cheesecake</h3>
+                            <p>New York style with berry compote</p>
+                            <span class="price">$8.49</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Drinks -->
+                <div class="menu-tab" id="drinks">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-aos="fade-up">
+                            <h3>House Wine</h3>
+                            <p>Red or white, glass or bottle</p>
+                            <span class="price">$7.99/$28.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                            <h3>Craft Beer</h3>
+                            <p>Selection of local and imported beers</p>
+                            <span class="price">$5.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                            <h3>Signature Cocktails</h3>
+                            <p>Ask your server about our seasonal specials</p>
+                            <span class="price">$10.99</span>
+                        </div>
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                            <h3>Fresh Juices</h3>
+                            <p>Orange, apple, or mixed fruit</p>
+                            <span class="price">$4.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="images/gallery1.jpg" alt="korean food jeyuk bokkeum fried pork" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="images/gallery2.jpg" alt="korean food bibimbap" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="images/gallery3.jpg" alt="Restaurant interior" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/gallery4.jpg" alt="Dessert" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="images/gallery5.jpg" alt="Bar area" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="images/gallery6.jpg" alt="Outdoor seating" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="images/gallery7.jpg" alt="Outdoor seating" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="images/gallery8.jpg" alt="Outdoor seating" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="reviews-grid">
+                <div class="review-card" data-aos="fade-up">
+                    <div class="review-text">
+                        <p>The food at Taste Haven is absolutely incredible. Every dish is prepared with such care and attention to detail. The atmosphere is warm and inviting, making it perfect for family dinners.</p>
+                    </div>
+                    <div class="review-author">
+                        <img src="images/review1.jpg" alt="Customer 1" loading="lazy">
+                        <div class="author-info">
+                            <h4>Aunula Chowdhury</h4>
+                            <div class="stars" aria-label="5 out of 5 stars">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="review-text">
+                        <p>I've been coming to Taste Haven for years, and it never disappoints. The service is exceptional, and the menu offers something for everyone. Highly recommended!</p>
+                    </div>
+                    <div class="review-author">
+                        <img src="images/review2.jpg" alt="Customer 2" loading="lazy">
+                        <div class="author-info">
+                            <h4>Joy Barua</h4>
+                            <div class="stars" aria-label="5 out of 5 stars">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="review-text">
+                        <p>Amazing experience! The staff went above and beyond to make our anniversary special. The food was delicious, and the presentation was beautiful. We'll definitely be back.</p>
+                    </div>
+                    <div class="review-author">
+                        <img src="images/review3.jpg" alt="Customer 3">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <div class="stars" aria-label="5 out of 5 stars">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservations" class="reservations">
+        <div class="container">
+            <h2 class="section-title">Make a Reservation</h2>
+            <form class="reservation-form" id="reservationForm" data-aos="fade-up">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Time</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Reserve Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-detail">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Culinary Street, Foodville, FC 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:1234567890">(123) 456-7890</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@tastehaven.com">info@tastehaven.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Monday - Friday: 11am - 10pm</p>
+                            <p>Saturday - Sunday: 9am - 11pm</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link instagram" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link twitter" aria-label="Twitter">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="map-container" data-aos="fade-left">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.184133404672!2d-73.98757472452632!3d40.758010571388!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1651234567890!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Taste Haven</h3>
+                    <p>Where flavor meets comfort. Experience the best dining experience in town with our exquisite dishes and exceptional service.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reservations">Reservations</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Opening Hours</h3>
+                    <div class="opening-hours">
+                        <p>Monday - Friday</p>
+                        <p>11:00 AM - 10:00 PM</p>
+                        <p>Saturday - Sunday</p>
+                        <p>9:00 AM - 11:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Taste Haven. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
